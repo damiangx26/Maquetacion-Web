@@ -1,104 +1,130 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>De tapita en tapita</title>
     <style>
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: bold;
-}
-section{
-    background: linear-gradient(110deg, #176044, #23945e);
-    color: white;
-    padding: 20px;
-    font-size: 30px;
-}
-header{
-   width: 100%;
-            height: 60px;
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
             background-color: white;
+            height: 60px;
             display: flex;
-            justify-content: space-between;
+            justify-content: space-around;
             align-items: center;
+        }
 
+        #nueve {
+            color: #176044;
+            font-size: 20px;
+            font-weight: bold;
+        }
 
-}
-
-
-
-
-
-
-a{
-    color: green;
-}
-
-
-#tres{
-    margin-left: 20px;
-}
-#cuatro{
-    margin-left: 20px;
-}
-#cinco{
-    margin-left: 20px;
-}
-#seis{
-    margin-left: 20px;
-}
-#siete{
-    color: #e5a900;
-}
-#ocho{
-border: 1px solid #75a78e;
-    border-radius: 30px;
-padding: 5px 10px;
-font-size: 12px;
-background-color: rgba(255,255,255,0.15);
-}
-#nueve{
-    margin-left:130px;
-}
-
-
-
-
-
-
-
+        #siete {
+            color: #e5a900;
+        }
+        a {
+            color: #496254;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+        }
+        #tres {
+            margin-left: 20px;
+        }
+        #cuatro {
+            margin-left: 20px;
+        }
+        #cinco {
+            margin-left: 20px;
+        }
+        #seis {
+            margin-left: 20px;
+        }
+        section {
+            background: linear-gradient(110deg, #176044, #23945e);
+            color: white;
+            padding: 50px;
+            display: flex;
+            align-items: center;
+        }
+        #contenido {
+            width: 60%;
+            margin-left: 100px;
+        }
+        #ocho {
+            border: 1px solid #75a78e;
+            border-radius: 30px;
+            padding: 10px;
+            font-size: 12px;
+            background-color: rgba(255,255,255,0.15);
+        }
+        h1 {
+            font-size: 60px;
+        }
+        #descripcion {
+            font-size: 17px;
+            font-weight: normal;
+        }
+        #boton {
+            background-color: #ffd65a;
+            color: #173b2b;
+            padding: 15px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-top: 15px;
+        }
+        #imagen {
+            width: 40%;
+        }
+        #imagen img {
+            width: 100%;
+        }
 
     </style>
 </head>
 <body>
-    
     <header>
-        <span id="nueve">
-        <div>
+        <div id="nueve">
             ♻ DE TAPITA <span id="siete">EN TAPITA</span>
         </div>
-</span>
-        <nav id="uno">
-        <a id="dos" href="">Proyecto</a>
-        <a id="tres" href="">Participar</a>
-        <a id="cuatro" href="">Contador</a>
-        <a id="seis" href="">Mural</a>
-        <a id="cinco" href="">Galeria</a>
+        <nav>
+            <a href="">Proyecto</a>
+            <a id="tres" href="">Participar</a>
+            <a id="cuatro" href="">Contador</a>
+            <a id="seis" href="">Mural</a>
+            <a id="cinco" href="">Galería</a>
         </nav>
-</header>
+    </header>
     <section>
-        <div id="ocho">
-            PEQUEÑAS ACCIONES, GRANDES CAMBIOS
-        </div>
-        <div>
+        <div id="contenido">
+            <div id="ocho">
+                PEQUEÑAS ACCIONES, GRANDES CAMBIOS
+            </div>
             <h1>
-        ¡DALE UNA <br>
-         SEGUNDA VIDA A <br>
-          TUS <span id="siete">TAPITAS!</span>
-        </h1>
-    </div>
+                ¡Dale una <br>
+                segunda vida a <br>
+                tus <span id="siete">tapitas!</span>
+            </h1>
+            <p id="descripcion">
+                Recolectamos tapitas plásticas para convertirlas
+                en un mural lleno de color. Súmate a esta iniciativa
+                y ayúdanos a cuidar nuestro entorno.
+            </p>
+            <a id="boton" href="">
+                Quiero participar ↗
+            </a>
+        </div>
+
+        <div id="imagen">
+            <img src="Tapitassss.png" alt="Tapitas recicladas">
+        </div>
     </section>
-        
+
 </body>
 </html>
