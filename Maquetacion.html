@@ -182,6 +182,45 @@ gap: 15px;
     html {
     scroll-behavior: smooth;
 }
+.cuadro{
+    background-color: #eaf4df;
+    width: 85%;
+    max-width: 900px;
+    padding: 45px 25px;
+    border-radius: 35px;
+    text-align: center;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+}
+.subtitulo{
+    color: #159b68;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.cuadro h1{
+    color: #173f30;
+    font-size: 36px;
+}
+.descripcion{
+    color: #63796d;
+    font-size: 20px;
+    line-height: 1.6;
+}
+.contador{
+    color: #16734b;
+    font-size: 55px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+.texto{
+    color: #244b3d;
+    font-size: 16px;
+}
+.agregar{
+    background-color: #16734b;
+    color: white;
+}
     </style>
 </head>
 <body>
@@ -281,5 +320,36 @@ gap: 15px;
 </div>
 </div>
     </nav>
+    <div class="cuadro">
+        <p class="subtitulo">
+            NUESTRA META COLECTIVA
+        </p>
+        <h1>¡Cada tapita cuenta!</h1>
+        <p class="descripcion">
+            Este conductor es una demostración.
+            Puedes actualizarlo para mostrar el avance de la recolección.
+        </p>
+        <div class="contador" id="contador">0</div>
+        <p class="texto">
+            tapitas recolectadas (contador de muestra)
+        </p>
+        <button class="agregar" onclick="agregar()">
+            + Agregar 10
+        </button>
+        <button class="reiniciar" onclick="reiniciar()">
+            Reiniciar
+        </button>
+    </div>
+    <script>
+        let cantidad = 0;
+        function agregar(){
+            cantidad += 10;
+            document.getElementById("contador").textContent = cantidad;
+        }
+        function reiniciar(){
+            cantidad = 0;
+            document.getElementById("contador").textContent = cantidad;
+        }
+    </script>
 </body>
 </html>
