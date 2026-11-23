@@ -227,6 +227,68 @@ gap: 15px;
     color: white;
     border-radius: 28px;
 }
+
+#galeria{
+    background-color: #bfe8c9;
+    padding: 68px 22px;
+    color: #0d3524;
+    line-height: 1.6;
+}
+#Galeriaa{
+    max-width: 690px;
+    margin: 0 auto 34px auto;
+    text-align: center;
+}
+#GaleriaProceso{
+    color: #1b7f4f;
+    font-size: 12.5px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin: 0;
+}
+#GaleriaProyecto{
+    color: #0d3524;
+    font-size: 43px;
+    line-height: 1.15;
+    margin: 8px 0 12px 0;
+}
+#GaleriaTexto{
+    color: #3b5a4a;
+    font-size: 16px;
+    margin: 0;
+}
+#fotos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    max-width: 1076px;
+    margin: 0 auto;
+}
+.foto{
+    box-sizing: border-box;
+    min-height: 160px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 20px;
+    border: 3px dashed #1b7f4f;
+    color: #0d4a31;
+    font-weight: 800;
+}
+.foto span{
+    display: block;
+    font-size: 35px;
+    margin-bottom: 7px;
+}
+#foto1{
+    background-color: #e9f6dc;
+}
+#foto2{
+    background-color: #f5e7a6;
+}
+#foto3{
+    background-color: #a8dcb5;
+}
     </style>
 </head>
 <body>
@@ -339,12 +401,25 @@ gap: 15px;
         <p class="texto">
             tapitas recolectadas (contador de muestra)
         </p>
-        <button class="agregar" onclick="agregar()">
+                <button class="agregar" onclick="agregar()">
             + Agregar 10
         </button>
         <button class="reiniciar" onclick="reiniciar()">
             Reiniciar
         </button>
+    </div>  
+
+    <div id="galeria">
+    <div id="Galeriaa">
+        <p id="GaleriaProceso">NUESTRO PROCESO</p>
+        <h2 id="GaleriaProyecto">Galería del proyecto</h2>
+        <p id="GaleriaTexto">Espacio para compartir los avances y momentos de la actividad.</p>
+    </div>
+    <div id="fotos">
+        <div class="foto" id="foto1"><div><span>📸</span>Recolección de tapitas</div></div>
+        <div class="foto" id="foto2"><div><span>🧺</span>Clasificación por colores</div></div>
+        <div class="foto" id="foto3"><div><span>🖼️</span>Construcción del mural</div></div>
+    </div>
     </div>
     <script>
         let cantidad = 0;
@@ -356,6 +431,9 @@ gap: 15px;
             cantidad = 0;
             document.getElementById("contador").textContent = cantidad;
         }
+    </script>
+</body>
+</html>
     </script>
 </body>
 </html>
