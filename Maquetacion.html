@@ -228,6 +228,56 @@ gap: 15px;
     border-radius: 28px;
 }
 
+#mural{
+    background-color: white;
+    padding: 80px 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#muralTexto{
+    width: 45%;
+}
+#muralSub{
+    color: #159b68;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0;
+}
+#muralTit{
+    color: #173b2b;
+    font-size: 43px;
+    line-height: 1.15;
+    margin: 10px 0 15px 0;
+}
+#muralDesc{
+    color: #3b5a4a;
+    font-size: 17px;
+    line-height: 1.6;
+}
+#botonMural{
+    background-color: #ffd65a;
+    color: #173b2b;
+    padding: 15px 22px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: bold;
+}
+#muralImagen{
+    width: 45%;
+    text-align: center;
+}
+#muralImagen img{
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    border: 3px dashed #1b7f4f;
+}
+
+
 #galeria{
     background-color: #bfe8c9;
     padding: 68px 22px;
@@ -407,7 +457,23 @@ gap: 15px;
         <button class="reiniciar" onclick="reiniciar()">
             Reiniciar
         </button>
-    </div>  
+    </div> 
+        <div id="mural">
+        <div id="muralTexto">
+            <p id="muralSub">NUESTRO OBJETIVO VISUAL</p>
+            <h2 id="muralTit">Así quedará el mural terminado</h2>
+            <p id="muralDesc">
+                Con todas las tapitas clasificadas por colores armaremos esta obra colectiva. 
+                Haz clic en el botón para ver en tiempo real cómo va avanzando la construcción.
+            </p>
+            <a id="botonMural" href="https://ejemplo.com/avance-mural">
+                Ver avance del mural ↗
+            </a>
+        </div>
+    <div id="muralImagen">
+            <img src="mural.jpg" alt="Boceto del mural de tapitas terminado">
+        </div>
+    </div>
 
     <div id="galeria">
     <div id="Galeriaa">
