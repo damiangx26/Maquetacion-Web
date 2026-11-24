@@ -5,86 +5,165 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>De tapita en tapita</title>
 <style>
-     body{
-        margin: 0;
-        font-family: Arial, Helvetica, sans-serif;
-     }
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background: linear-gradient(90deg, #0d4d35, #1b8758);
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 150px;
+    border-bottom: 4px solid #ffd65a;
+}
+#nueve{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+#siete {
+    color: #ffd65a;
+}
+a{
+    color: #496254;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+header a{
+    color: white;
+    font-size: 14px;
+}
+#tres{
+    margin-left: 20px;
+}
+#cuatro{
+    margin-left: 20px;
+}
+#cinco{
+    margin-left: 20px;
+}
+#seis{
+    margin-left: 20px;
+}
+#portada{
+    background: linear-gradient(110deg, #0c4a33, #13824f 50%, #2fbd78);
+    color: white;
+    padding: 80px 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#contenido{
+    width: 55%;
+}
+#ocho{
+    display: inline-block;
+    background-color: #ffd65a;
+    color: #173b2b;
+    border-radius: 30px;
+    padding: 10px 14px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+h1{
+    font-size: 60px;
+}
+#portada h1{
+    font-size: 68px;
+    line-height: 1.05;
+    margin: 20px 0;
+}
+#resaltado{
+            color: #ffd65a;
+}
+#descripcion{
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 1.6;
+    width: 85%;
+}
+#boton{
+    background: linear-gradient(#ffd65a, #ffc21a);
+    color: #173b2b;
+    padding: 15px 22px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 15px;
+}
 
-     header{
-        background-color: white;
-        height: 60px;
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-     }
-
-     #nueve{
-        color: #176044;
-        font-size: 20px;
-        font-weight: bold;
-        }
-
-     #siete {
-        color: #e5a900;
-     }
-        a{
-            color: #496254;
-            text-decoration: none;
-            font-size: 15px;
-            font-weight: bold;
-        }
-        #tres{
-            margin-left: 20px;
-        }
-        #cuatro{
-            margin-left: 20px;
-        }
-        #cinco{
-            margin-left: 20px;
-        }
-        #seis{
-            margin-left: 20px;
-        }
-        section{
-            background: linear-gradient(110deg, #176044, #23945e);
-            color: white;
-            padding: 50px;
-            display: flex;
-            align-items: center;
-        }
-        #contenido{
-            width: 60%;
-            margin-left: 100px;
-        }
-        #ocho{
-            border: 1px solid #75a78e;
-            border-radius: 30px;
-            padding: 10px;
-            font-size: 12px;
-            background-color: rgba(255,255,255,0.15);
-        }
-        h1{
-            font-size: 60px;
-        }
-        #descripcion{
-            font-size: 17px;
-            font-weight: normal;
-        }
-        #boton{
-            background-color: #ffd65a;
-            color: #173b2b;
-            padding: 15px;
-            border-radius: 10px;
-            display: inline-block;
-            margin-top: 15px;
-        }
-        #imagen{
-            width: 40%;
-        }
-        #imagen img{
-            width: 100%;
-        }
-        *{
+#imagen{
+    width: 40%;
+    height: 320px;
+    position: relative;
+}
+#halo{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    position: absolute;
+    top: 35px;
+    left: 50%;
+    margin-left: -125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#aro{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 10px solid #ffd65a;
+    background-color: #1a8a58;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#centro{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #8fd16a;
+    color: white;
+    font-size: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.punto{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 5px solid white;
+    position: absolute;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+#punto1{
+    background-color: #ffd04a;
+    top: 25px;
+    left: 8%;
+}
+#punto2{
+    background-color: #5bbde0;
+    top: 45px;
+    right: 8%;
+}
+#punto3{
+    background-color: #f4766b;
+    bottom: 35px;
+    left: 5%;
+}
+#punto4{
+    background-color: #c5ee6a;
+    bottom: 30px;
+    right: 18%;
+}
+*{
     box-sizing: border-box;
 }
 #pagdos{
@@ -280,7 +359,6 @@
     font-size: 18px;
     font-weight: bold;
     cursor: pointer;
-
 }
 .reiniciar{
     background-color: #16734b;
@@ -292,7 +370,6 @@
     font-weight: bold;
     cursor: pointer;
 }
-
 #mural{
     background-color: #0d3524;
     padding: 80px 50px;
@@ -341,8 +418,6 @@
     border-radius: 20px;
     border: 3px solid #1b7f4f;
 }
-
-
 #galeria{
     background-color: #bfe8c9;
     padding: 68px 22px;
@@ -389,6 +464,10 @@
     border: 3px dashed #1b7f4f;
     color: #0d4a31;
     font-weight: 800;
+    transition: 0.2s;
+}
+.foto:hover{
+    transform: rotate(-2deg) scale(1.03);
 }
 .foto span{
     display: block;
@@ -405,7 +484,6 @@
     background-color: #a8dcb5;
 }
 .cambios{
-    
     min-height: 160px;
     display: grid;
     place-items: center;
@@ -414,6 +492,53 @@
     border: 3px dashed #1b7f4f;
     color: #0d4a31;
     font-weight: 800;
+}
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+#nueve{
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+#nueve:hover{
+    transform: scale(1.06);
+}
+header a{
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+header a:hover{
+    background-color: #ffd65a;
+    color: #27421f;
+}
+
+#ocho{
+    animation: aparecer 0.8s ease both;
+}
+#portada h1{
+    animation: aparecer 0.8s ease 0.2s both;
+}
+#descripcion{
+    animation: aparecer 0.8s ease 0.4s both;
+}
+#imagen{
+    animation: aparecer 1s ease 0.5s both;
+}
+
+#boton{
+    transition: 0.2s;
+}
+#boton:hover{
+    transform: translateY(-3px);
 }
     </style>
 </head>
@@ -430,7 +555,7 @@
             <a id="cinco" href="#galeria">Galería</a>
         </nav>
     </header>
-    <section>
+    <section id="portada">
         <div id="contenido">
             <div id="ocho">
                 PEQUEÑAS ACCIONES, GRANDES CAMBIOS
@@ -438,7 +563,7 @@
             <h1>
                 ¡Dale una <br>
                 segunda vida a <br>
-                tus <span id="siete">tapitas!</span>
+                tus <span id="resaltado">tapitas!</span>
             </h1>
             <p id="descripcion">
                 Recolectamos tapitas plásticas para convertirlas
@@ -451,12 +576,18 @@
         </div>
 
         <div id="imagen">
-            <img src="Tapitassss.png" alt="Tapitas recicladas">
+            <div id="halo">
+                <div id="aro">
+                    <div id="centro">♻</div>
+                </div>
+            </div>
+            <div class="punto" id="punto1"></div>
+            <div class="punto" id="punto2"></div>
+            <div class="punto" id="punto3"></div>
+            <div class="punto" id="punto4"></div>
         </div>
     </section>
 
-
-      
 <nav id="pagdos">
     <div class="encabezado">
         <p class="sal">CONOCE LA INICIATIVA</p>
@@ -465,9 +596,7 @@
             Una tapita parece pequeña, pero muchas juntas pueden crear algo increíble.
         </p>
     </div>
-
     <div class="contenedor-tarjetas">
-
         <div class="tarjeta objetivo">
             <h1 class="icono">🎯</h1>
             <h2>Nuestro objetivo</h2>
@@ -476,7 +605,6 @@
                 dentro de la comunidad educativa.
             </p>
         </div>
-
         <div class="tarjeta ambiente">
             <h1 class="icono">🌱</h1>
             <h2>Cuidamos el ambiente</h2>
@@ -497,10 +625,7 @@
 
     </div>
 </nav>
-
-
 <nav id="pagtres">
-
     <div class="encabezado">
         <p class="etiqueta-participar">SÚMATE</p>
         <h1 class="tit">¿Cómo puedes participar?</h1>
@@ -508,9 +633,7 @@
             ¡Es muy fácil! Cada aporte ayuda a acercarnos a nuestra meta.
         </p>
     </div>
-
     <div class="contenedor-tarjetas">
-
         <div class="tarjeta paso uno">
             <h1 class="numero">1</h1>
             <h2>Reúne</h2>
@@ -518,7 +641,6 @@
                 Guarda las tapitas plásticas de botellas que uses en casa.
             </p>
         </div>
-
         <div class="tarjeta paso dos">
             <h1 class="numero">2</h1>
             <h2>Limpia</h2>
@@ -526,7 +648,6 @@
                 Asegúrate de que estén limpias y secas antes de entregarlas.
             </p>
         </div>
-
         <div class="tarjeta paso tres">
             <h1 class="numero">3</h1>
             <h2>Deposita</h2>
@@ -534,7 +655,6 @@
                 Llévalas al punto de recolección habilitado en el colegio.
             </p>
         </div>
-
     </div>
 </nav>
     <div class="cuadro">
