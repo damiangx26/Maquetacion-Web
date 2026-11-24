@@ -84,100 +84,128 @@
         #imagen img{
             width: 100%;
         }
-        #yupi{
-    text-align: center;
-
-}
-#sal{
-color:rgb(62, 148, 62);
-font-size: 17px;
-font-weight: bold;
-}
-#las{
-    font-size: 15px;
-    color: dimgray;
-}
-#tit{
-    font-size: 45px;
-    color: #173b2b;
-}
-#pap{
-width: 310px;
-margin-left: 110px;
-grid-area: uno;
-}
-#pep{
-width: 310px;
-grid-area: dos;
-margin-left: 65px;
-}
-#pip{
-width: 310px;  
-grid-area: tres;  
-margin-left: 1px;
-}
-#obj{
-    display: grid;
-grid-template-rows: 100px;
-grid-template-columns: 33% 33% 33%;
-grid-template-areas: "uno dos tres";
-gap: 15px;
-}
-#papp{
-    font-size: 24px;
-    color: #173b2b;
-}
-#pepp{
-    font-size: 24px;
-    color: #173b2b;
-}
-#pipp{
-    font-size: 24px;
-    color: #173b2b;
-}
-#pappp{
-    font-size: 16px;
-    color: dimgray;;
-}
-#peppp{
-    font-size: 16px;
-    color: dimgray;;
-}
-#pippp{
-    font-size: 16px;
-    color: dimgray;;
+        *{
+    box-sizing: border-box;
 }
 #pagdos{
-    padding-top: 100px;
-    padding-bottom: 150px;
+    background-color: #d5f5a8;
+    padding: 75px 25px 90px;
+    text-align: center;
 }
-#huno{
-    color: goldenrod;
+.encabezado{
+    text-align: center;
+    margin-bottom: 35px;
+}
+.sal{
+    color: #16804e;
+    font-size: 15px;
+    font-weight: bold;
+}
+.tit{
+    font-size: 36px;
+    color: #173b2b;
+    margin: 15px 0;
+}
+.las{
+    font-size: 15px;
+    color: #555;
+}
+.contenedor-tarjetas{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 860px;
+    margin: auto;
+}
+.tarjeta{
+    padding: 22px;
+    border: 2px solid white;
+    border-radius: 18px;
+    text-align: left;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.tarjeta:hover{
+    transform: translateY(-7px) scale(1.02);
+}
+.icono{
+    width: 48px;
+    height: 48px;
+    background-color: white;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-size: 27px;
 }
-#hdos{
-    color: goldenrod;
-    font-size: 27px;
+.objetivo{
+    background-color: #ffe58a;
 }
-#htres{
-    color: goldenrod;
-    font-size: 27px;
+.ambiente{
+    background-color: #91e2b4;
 }
-#hobj{
-    font-size: 27px;
+.arte{
+    background-color: #9bddec;
 }
-#hplan{
-    font-size: 27px;
+.tarjeta h2{
+    font-size: 17px;
+    color: #173b2b;
+    margin-bottom: 10px;
 }
-#hart{
-    font-size: 27px;
-}
-#links{
-    position: fixed;
+.tarjeta p{
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
 }
 #pagtres{
-    padding-top: 100px;
-    padding-bottom: 180px;
+    background-color: #1b9867;
+    padding: 75px 25px 90px;
+    text-align: center;
+}
+#pagtres .tit{
+    color: white;
+}
+#pagtres .las{
+    color: white;
+}
+.etiqueta-participar{
+    display: inline-block;
+    background-color: #ffdf57;
+    color: #12623e;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 7px 15px;
+    border-radius: 20px;
+}
+.paso{
+    border: none;
+    border-radius: 13px;
+}
+.uno{
+    background-color: #ffe58a;
+}
+.dos{
+    background-color: #c5ed65;
+}
+.tres{
+    background-color: #9bddec;
+}
+.numero{
+    display: inline-block;
+    background-color: #064b35;
+    color: white;
+    font-size: 15px;
+    padding: 5px 10px;
+    border-radius: 7px;
+    margin: 0 0 10px 0;
+}
+.paso h2{
+    font-size: 16px;
+    margin: 5px 0;
+}
+.paso p{
+    font-size: 13px;
+    margin-bottom: 0;
 }
     html {
     scroll-behavior: smooth;
@@ -402,63 +430,88 @@ gap: 15px;
 
 <br><br><br>
 
-       <nav id="pagdos">
-       <div id="yupi">
-<p id="sal">CONOCE LA INICIATIVA</p>
-<h1 id="tit">Un proyecto que transforma</h1>
-<p id="las">Una tapita parece pequeña, pero muchas juntas pueden crear algo increíble.</p>
-        </div><br>
+      
+<nav id="pagdos">
+    <div class="encabezado">
+        <p class="sal">CONOCE LA INICIATIVA</p>
+        <h1 class="tit">Un proyecto que transforma</h1>
+        <p class="las">
+            Una tapita parece pequeña, pero muchas juntas pueden crear algo increíble.
+        </p>
+    </div>
 
-<div id="obj">
-        <div id="pap">
-            <h1 id="hobj">🎯</h1>
-            <h2 id="papp">Nuestro objetivo</h2>
-            <p id="pappp">Promover la recolección y reutilización de tapitas plásticas dentro de la comunidad educativa.</p>
+    <div class="contenedor-tarjetas">
+
+        <div class="tarjeta objetivo">
+            <h1 class="icono">🎯</h1>
+            <h2>Nuestro objetivo</h2>
+            <p>
+                Promover la recolección y reutilización de tapitas plásticas
+                dentro de la comunidad educativa.
+            </p>
         </div>
 
-        <div id="pep">
-            <h1 id="hplan">🌱</h1>
-            <h2 id="pepp">Cuidamos el ambiente</h2>
-            <p id="peppp">Fomentamos hábitos responsables y reducimos los residuos que pueden terminar contaminando.</p>
-        </div>
-        
-<div id="pip">
-    <h1 id="hart">🎨</h1>
-    <h2 id="pipp">Arte colectivo</h2>
-    <p id="pippp">Usaremos las tapitas reunidas para crear un mural colorido que represente el trabajo en equipo.</p>
-</div>
-</div>
-    </nav>
-
-    <br>
-
-    <nav id="pagtres">
-       <div id="yupi">
-<p id="sal">Súmate</p>
-<h1 id="tit">¿Cómo puedes participar?</h1>
-<p id="las">¡Es muy fácil! Cada aporte ayuda a acercarnos a nuestra meta.</p>
-        </div><br>
-
-<div id="obj">
-        <div id="pap">
-            <h1 id="huno">1</h1>
-            <h2 id="papp">Reúne</h2>
-            <p id="pappp">Guarda las tapitas plásticas de botellas que uses en casa.</p>
+        <div class="tarjeta ambiente">
+            <h1 class="icono">🌱</h1>
+            <h2>Cuidamos el ambiente</h2>
+            <p>
+                Fomentamos hábitos responsables y reducimos los residuos
+                que pueden terminar contaminando.
+            </p>
         </div>
 
-        <div id="pep">
-            <h1 id="hdos">2</h1>
-            <h2 id="pepp">Limpia</h2>
-            <p id="peppp">Asegúrate de que estén limpias y secas antes de entregarlas.</p>
+        <div class="tarjeta arte">
+            <h1 class="icono">🎨</h1>
+            <h2>Arte colectivo</h2>
+            <p>
+                Usaremos las tapitas reunidas para crear un mural colorido
+                que represente el trabajo en equipo.
+            </p>
         </div>
-        
-<div id="pip">
-    <h1 id="htres">3</h1>
-    <h2 id="pipp">Deposita</h2>
-    <p id="pippp">Llévalas al punto de recolección habilitado en el colegio.</p>
-</div>
-</div>
-    </nav>
+
+    </div>
+</nav>
+
+<br>
+
+<nav id="pagtres">
+
+    <div class="encabezado">
+        <p class="etiqueta-participar">SÚMATE</p>
+        <h1 class="tit">¿Cómo puedes participar?</h1>
+        <p class="las">
+            ¡Es muy fácil! Cada aporte ayuda a acercarnos a nuestra meta.
+        </p>
+    </div>
+
+    <div class="contenedor-tarjetas">
+
+        <div class="tarjeta paso uno">
+            <h1 class="numero">01</h1>
+            <h2>Reúne</h2>
+            <p>
+                Guarda las tapitas plásticas de botellas que uses en casa.
+            </p>
+        </div>
+
+        <div class="tarjeta paso dos">
+            <h1 class="numero">02</h1>
+            <h2>Limpia</h2>
+            <p>
+                Asegúrate de que estén limpias y secas antes de entregarlas.
+            </p>
+        </div>
+
+        <div class="tarjeta paso tres">
+            <h1 class="numero">03</h1>
+            <h2>Deposita</h2>
+            <p>
+                Llévalas al punto de recolección habilitado en el colegio.
+            </p>
+        </div>
+
+    </div>
+</nav>
     <div class="cuadro">
         <p class="subtitulo">
             NUESTRA META COLECTIVA
