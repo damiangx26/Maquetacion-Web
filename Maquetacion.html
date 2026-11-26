@@ -592,7 +592,138 @@ footer{
     color: darkgreen;
     border: #0d3524 3px solid;
 }
-    </style>
+
+@media (max-width: 1100px){
+    header{
+        padding: 0 30px;
+    }
+    #portada{
+        padding: 90px 30px 60px;
+    }
+    footer{
+        padding: 60px 30px;
+    }
+    #marcela{
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media (max-width: 768px){
+    header{
+        height: auto;
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 8px;
+    }
+    header nav{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+    header a{
+        font-size: 12px;
+        padding: 5px 9px;
+    }
+    #tres, #cuatro, #cinco, #seis{
+        margin-left: 0;
+    }
+    #portada{
+        flex-direction: column;
+        padding: 130px 20px 50px;
+        text-align: center;
+    }
+    #contenido{
+        width: 100%;
+    }
+    #portada h1{
+        font-size: 40px;
+    }
+    #descripcion{
+        width: 100%;
+        font-size: 16px;
+    }
+    #imagen{
+        width: 100%;
+        max-width: 320px;
+        height: 290px;
+        margin-top: 30px;
+    }
+    #pagdos, #pagtres{
+        padding: 55px 20px 65px;
+    }
+    .tit{
+        font-size: 30px;
+    }
+    .las{
+        font-size: 16px;
+    }
+    .contenedor-tarjetas{
+        grid-template-columns: 1fr;
+    }
+    .cuadro{
+        width: 90%;
+        padding: 35px 20px;
+    }
+    .cuadro h1{
+        font-size: 28px;
+    }
+    .descripcion{
+        font-size: 16px;
+    }
+    .contador{
+        font-size: 45px;
+    }
+    .agregar, .reiniciar{
+        font-size: 16px;
+        margin: 5px;
+    }
+    #mural{
+        flex-direction: column;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    #muralTexto{
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #muralTit{
+        font-size: 32px;
+    }
+    #muralDesc{
+        font-size: 16px;
+    }
+    #muralImagen{
+        width: 100%;
+    }
+    #galeria{
+        padding: 50px 20px;
+    }
+    #GaleriaProyecto{
+        font-size: 32px;
+    }
+    #fotos{
+        grid-template-columns: 1fr;
+    }
+    footer{
+        padding: 40px 20px;
+    }
+    #marcela{
+        padding: 35px 20px;
+        width: 100%;
+    }
+    #nose{
+        font-size: 32px;
+    }
+    #aa{
+        font-size: 18px;
+    }
+    #ee{
+        padding: 15px 20px;
+    }
+}
+</style>
 </head>
 <body>
     <header>
