@@ -888,15 +888,16 @@ footer{
         <div class="foto" id="foto3"><div><span>🖼️</span>Construcción del mural</div></div>
     </div>
     </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script>
         let cantidad = 0;
         function agregar(){
             cantidad += 10;
-            document.getElementById("contador").textContent = cantidad;
+            $("#contador").text(cantidad);
         }
         function reiniciar(){
             cantidad = 0;
-            document.getElementById("contador").textContent = cantidad;
+            $("#contador").text(cantidad);
         }
     </script>
     <footer>
