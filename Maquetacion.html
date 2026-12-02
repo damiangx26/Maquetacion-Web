@@ -83,7 +83,7 @@ h1{
     margin: 20px 0;
 }
 #resaltado{
-            color: #ffd65a;
+    color: #ffd65a;
 }
 #descripcion{
     font-size: 17px;
@@ -92,12 +92,14 @@ h1{
     width: 85%;
 }
 #boton{
-    background: linear-gradient(#ffd65a, #ffc21a);
+    background-color: #ffd65a;
     color: #173b2b;
     padding: 15px 22px;
     border-radius: 10px;
     display: inline-block;
     margin-top: 15px;
+    font-size: 15px;
+    font-weight: bold;
 }
 
 #imagen{
@@ -295,7 +297,6 @@ h1{
     font-size: 19px;
     color: #173b2b;
 }
-
 .tarjeta p{
     font-size: 17px;
 }
@@ -318,7 +319,7 @@ h1{
     border-radius: 7px;
     margin: 0 auto 10px;
 }
-    html {
+html {
     scroll-behavior: smooth;
 }
 body{
@@ -528,7 +529,6 @@ header a:hover{
     background-color: #ffd65a;
     color: #27421f;
 }
-
 #ocho{
     animation: aparecer 0.8s ease both;
 }
@@ -541,22 +541,18 @@ header a:hover{
 #imagen{
     animation: aparecer 1s ease 0.5s both;
 }
-
 #boton{
     transition: 0.2s;
 }
 #boton:hover{
     transform: translateY(-3px);
 }
-
-
 #botonMural{
     transition: 0.2s;
 }
 #botonMural:hover{
     transform: translateY(-3px);
 }
-
 #muralImagen{
     transition: 0.2s;
 }
@@ -608,7 +604,6 @@ footer{
         padding-right: 50px;
     }
 }
-
 @media (max-width: 768px){
     header{
         height: auto;
@@ -738,12 +733,13 @@ footer{
             <a id="cinco" href="#galeria">Galería</a>
         </nav>
     </header>
+
     <section id="portada">
         <div id="contenido">
             <div id="ocho">
                 PEQUEÑAS ACCIONES, GRANDES CAMBIOS
             </div>
-            <h1>
+            <h1 id="titulo">
                 ¡Dale una <br>
                 segunda vida a <br>
                 tus <span id="resaltado">tapitas!</span>
@@ -753,7 +749,7 @@ footer{
                 en un mural lleno de color. Súmate a esta iniciativa
                 y ayúdanos a cuidar nuestro entorno.
             </p>
-            <a id="boton" href="">
+            <a id="boton" href="#" onclick="botones(); return false;">
                 Quiero participar ↗
             </a>
         </div>
@@ -796,7 +792,6 @@ footer{
                 que pueden terminar contaminando.
             </p>
         </div>
-
         <div class="tarjeta arte">
             <h1 class="icono">🎨</h1>
             <h2>Arte colectivo</h2>
@@ -805,9 +800,9 @@ footer{
                 que represente el trabajo en equipo.
             </p>
         </div>
-
     </div>
 </nav>
+
 <nav id="pagtres">
     <div class="encabezado">
         <p class="etiqueta-participar">SÚMATE</p>
@@ -840,6 +835,7 @@ footer{
         </div>
     </div>
 </nav>
+
 <nav id="onini">
     <div class="cuadro">
         <p class="subtitulo">
@@ -851,14 +847,15 @@ footer{
             Puedes actualizarlo para mostrar el avance de la recolección.
         </p>
         <div class="contador" id="contador">0</div>
-                <button class="agregar" onclick="agregar()">
+        <button class="agregar" onclick="agregar()">
             + Agregar 10
         </button>
         <button class="reiniciar" onclick="reiniciar()">
             Reiniciar
         </button>
-    </div> 
-        <div id="mural">
+    </div>
+
+    <div id="mural">
         <div id="muralTexto">
             <p id="muralSub">NUESTRO OBJETIVO VISUAL</p>
             <h2 id="muralTit">Así quedará el mural terminado</h2>
@@ -870,13 +867,13 @@ footer{
                 Ver avance del mural ↗
             </a>
         </div>
-    <div id="muralImagen">
+        <div id="muralImagen">
             <img src="mural.jpg" alt="Boceto del mural de tapitas terminado">
         </div>
     </div>
-</nav>   
+</nav>
 
-    <div id="galeria">
+<div id="galeria">
     <div id="Galeriaa">
         <p id="GaleriaProceso">NUESTRO PROCESO</p>
         <h2 id="GaleriaProyecto">Galería del proyecto</h2>
@@ -887,25 +884,37 @@ footer{
         <div class="foto" id="foto2"><div><span>🧺</span>Clasificación por colores</div></div>
         <div class="foto" id="foto3"><div><span>🖼️</span>Construcción del mural</div></div>
     </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+    let cantidad = 0;
+
+    function agregar(){
+        cantidad += 10;
+        $("#contador").text(cantidad);
+    }
+
+    function reiniciar(){
+        cantidad = 0;
+        $("#contador").text(cantidad);
+    }
+
+    function botones() {
+        $("#titulo").text("Reciclaje de tapitas: !una iniciativa que transforma residuos en arte¡");
+
+        $("#ultimo").text("Cada Tapita Cuenta");
+    }
+</script>
+
+<footer>
+    <div id="marcela">
+        <h2 id="nose"><span id="ultimo">¡El cambio empieza contigo!</span></h2>
+        <p id="aa">Participa,inicia la iniciativa e invita a tus compañeros a formar parte de este proyecto</p>
+        <button id="ee"><a href="#portada">Volver al inicio ⬆️</a></button>
     </div>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script>
-        let cantidad = 0;
-        function agregar(){
-            cantidad += 10;
-            $("#contador").text(cantidad);
-        }
-        function reiniciar(){
-            cantidad = 0;
-            $("#contador").text(cantidad);
-        }
-    </script>
-    <footer>
-        <div id="marcela">
-            <h2 id="nose">¡El cambio empieza contigo!</h2>
-            <pid id="aa">Participa,inicia la iniciativa e invita a tus compañeros a formar parte de este proyecto</p>
-            <button id="ee"><a href="portada">Volver al inicio ⬆️</a></button>
-        </div>
-    </footer>
+</footer>
+
 </body>
 </html>
